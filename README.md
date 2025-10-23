@@ -1,0 +1,1 @@
+# loops-and-methods-in-JavaScript-homework
